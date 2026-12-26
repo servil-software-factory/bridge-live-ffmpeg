@@ -1,0 +1,21 @@
+{
+  "name": "FFmpeg/FFmpeg",
+  "upstream": "https://github.com/FFmpeg/FFmpeg.git",
+  "branch": "master",
+  "updated_utc": "2026-12-26T12:58:02Z",
+  "commit_count": 130957,
+  "commits_ported_this_run": 23,
+  "sha1_tip": "65a7c554fe200af5911f90c19c1ee06717434cf1",
+  "sha256_tip": "4067e0004c30c8d350aefc33d9e95a7b67847f096f11b427e9584a705201f08f",
+  "blake3_tip": "nexcphnyye2dvf0bfmkj6e6t8mwhxx2vkxs53nk7rqrvngjeq981",
+  "fetch_s": 0.289,
+  "bridge_s": 1.273,
+  "verify_s": 43.129,
+  "parity_verified": true,
+  "index_fetch_verified": true,
+  "bundle": {
+    "file": "ffmpeg-sha256.bundle",
+    "bytes": 244622395,
+    "sha256": "97b1a0e00022d8741523d8a9686e2a79557d0741f24fb82507ba7f95cc6941a6"
+  }
+}
